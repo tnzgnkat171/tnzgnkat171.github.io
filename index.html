@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Minh Khang — Trang Giới Thiệu Bản Thân</title>
+  <meta
+    name="description"
+    content="Trang web giới thiệu bản thân phong cách glassmorphism hiện đại: thông tin cá nhân, dự án đã làm, học vấn, mục tiêu và sở thích."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b3dff'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='25' r='10' fill='white'/%3E%3Cpath d='M16 50a16 14 0 0 1 32 0' fill='white'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Floating Bubbles -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <span class="orb orb--3"></span>
+    <span class="orb orb--4"></span>
+  </div>
+
+  <div class="page-shell">
+    <!-- Subtle Utility Action -->
+    <div class="utility-bar">
+      <button type="button" id="btn-edit-profile" class="utility-btn" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 20h9" />
+          <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+        </svg>
+        <span>Tùy chỉnh thông tin</span>
+      </button>
+    </div>
+
+    <!-- Top Glass Header Profile Card -->
+    <header class="glass-card profile-header" id="profile-header">
+      <div class="header-identity">
+        <div class="avatar-wrap">
+          <img
+            id="profile-avatar"
+            src="assets/avatar.jpg"
+            alt="Ảnh đại diện cá nhân"
+            class="avatar-img"
+          />
+          <span class="avatar-status" title="Đang hoạt động" aria-hidden="true"></span>
+        </div>
+
+        <div class="identity-meta">
+          <h1 id="profile-name" class="profile-name">Nguyễn Minh Khang</h1>
+          <p id="profile-role" class="profile-role">Freelancer • Developer &amp; Designer</p>
+
+          <div class="social-links" aria-label="Liên kết mạng xã hội">
+            <a id="social-fb" href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--fb" title="Facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z" />
+              </svg>
+            </a>
+            <a id="social-ig" href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--ig" title="Instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a id="social-gh" href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--gh" title="GitHub" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+              </svg>
+            </a>
+            <a id="social-mail" href="mailto:hello@minhkhang.dev" class="social-btn social-btn--mail" title="Gửi Email" aria-label="Gửi Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-divider" aria-hidden="true"></div>
+
+      <div class="header-info-grid">
+        <div class="info-item">
+          <span class="info-label">Email</span>
+          <button type="button" id="copy-email" class="info-value info-value--copy" title="Nhấn để sao chép email">
+            <span id="profile-email">hello@minhkhang.dev</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">Ngày sinh</span>
+          <span id="profile-dob" class="info-value">08/05/2004</span>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">Số điện thoại</span>
+          <button type="button" id="copy-phone" class="info-value info-value--copy" title="Nhấn để sao chép số điện thoại">
+            <span id="profile-phone">0987 654 321</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">Địa chỉ</span>
+          <span id="profile-address" class="info-value">Hà Nội, Việt Nam</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Two-Column Content -->
+    <div class="workspace-grid">
+      <!-- Left Navigation Rail -->
+      <nav class="glass-card sidebar-nav" role="tablist" aria-label="Điều hướng hồ sơ">
+        <button
+          type="button"
+          role="tab"
+          id="tab-btn-about"
+          class="nav-tab is-active"
+          aria-selected="true"
+          aria-controls="pane-about"
+          data-tab="about"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M5 20a7 7 0 0 1 14 0" />
+          </svg>
+          <span>Bản thân</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-btn-education"
+          class="nav-tab"
+          aria-selected="false"
+          aria-controls="pane-education"
+          data-tab="education"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" />
+          </svg>
+          <span>Học vấn</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-btn-goals"
+          class="nav-tab"
+          aria-selected="false"
+          aria-controls="pane-goals"
+          data-tab="goals"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Mục tiêu</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-btn-hobbies"
+          class="nav-tab"
+          aria-selected="false"
+          aria-controls="pane-hobbies"
+          data-tab="hobbies"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span>Sở thích</span>
+        </button>
+      </nav>
+
+      <!-- Right Glass Content Panel -->
+      <main class="glass-card content-panel" id="main-content">
+        <!-- TAB 1: BẢN THÂN -->
+        <section
+          id="pane-about"
+          class="tab-pane is-active"
+          role="tabpanel"
+          aria-labelledby="tab-btn-about"
+        >
+          <div class="section-block">
+            <h2 class="section-heading">Giới thiệu</h2>
+            <div class="about-copy">
+              <p id="profile-bio-1">
+                Mình là một Freelancer tự do, đang hoạt động trong các lĩnh vực Thiết kế giao diện (UI/UX), Lập trình Web và Social Media.
+              </p>
+              <p id="profile-bio-2">
+                Hiện tại mình vừa học vừa làm cũng như không ngừng trau dồi bản thân để ngày càng hoàn thiện hơn. Đối với mình, mỗi ngày chỉ cần tiến bộ thêm một chút thì tương lai chắc chắn sẽ tốt đẹp hơn.
+              </p>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h2 class="section-heading">Mình đã làm được</h2>
+            <div class="projects-grid">
+              <button
+                type="button"
+                id="project-btn-1"
+                class="project-card"
+                data-project="shop"
+              >
+                <div class="project-thumb">
+                  <img src="assets/project-shop.jpg" alt="Giao diện Website cửa hàng trực tuyến" loading="lazy" />
+                  <div class="project-overlay">
+                    <span class="project-overlay-pill">Xem chi tiết</span>
+                  </div>
+                </div>
+                <div class="project-meta">
+                  <span class="project-title">Shop Dịch Vụ Số</span>
+                  <span class="project-tag">E-Commerce • UI Design</span>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                id="project-btn-2"
+                class="project-card"
+                data-project="portal"
+              >
+                <div class="project-thumb">
+                  <img src="assets/project-portal.jpg" alt="Giao diện cổng tiện ích trực tuyến" loading="lazy" />
+                  <div class="project-overlay">
+                    <span class="project-overlay-pill">Xem chi tiết</span>
+                  </div>
+                </div>
+                <div class="project-meta">
+                  <span class="project-title">Cổng Tiện Ích Web</span>
+                  <span class="project-tag">Web App • Full-stack</span>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                id="project-btn-3"
+                class="project-card"
+                data-project="dashboard"
+              >
+                <div class="project-thumb">
+                  <img src="assets/project-dashboard.jpg" alt="Giao diện quản trị dịch vụ mạng xã hội" loading="lazy" />
+                  <div class="project-overlay">
+                    <span class="project-overlay-pill">Xem chi tiết</span>
+                  </div>
+                </div>
+                <div class="project-meta">
+                  <span class="project-title">Dịch Vụ Social</span>
+                  <span class="project-tag">Dashboard • Analytics</span>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                id="project-btn-4"
+                class="project-card"
+                data-project="landing"
+              >
+                <div class="project-thumb">
+                  <img src="assets/project-landing.jpg" alt="Giao diện Landing Page sáng tạo" loading="lazy" />
+                  <div class="project-overlay">
+                    <span class="project-overlay-pill">Xem chi tiết</span>
+                  </div>
+                </div>
+                <div class="project-meta">
+                  <span class="project-title">Creative Landing Page</span>
+                  <span class="project-tag">Brand Site • Responsive</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-heading section-heading--sub">Mình có thể làm</h3>
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Thiết kế &amp; Lập trình Web</h4>
+                  <p class="service-desc">Xây dựng website giới thiệu cá nhân, landing page và web bán hàng mượt mà trên mọi thiết bị.</p>
+                </div>
+              </article>
+
+              <article class="service-card">
+                <div class="service-icon service-icon--teal" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2Z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Thiết kế UI/UX &amp; Đồ họa</h4>
+                  <p class="service-desc">Tối ưu trải nghiệm người dùng, bố cục hiện đại, màu sắc hài hòa và nhận diện thương hiệu số.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: HỌC VẤN -->
+        <section
+          id="pane-education"
+          class="tab-pane"
+          role="tabpanel"
+          aria-labelledby="tab-btn-education"
+        >
+          <div class="section-block">
+            <h2 class="section-heading">Học vấn</h2>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Đại học Công nghệ — Khoa CNTT</h3>
+                  <span class="timeline-date">2022 – Hiện tại</span>
+                </div>
+                <p class="timeline-desc">
+                  Tập trung chuyên sâu vào Phát triển Web, Cấu trúc dữ liệu, Thiết kế giao diện người dùng và làm việc nhóm theo quy trình sản phẩm thực tế.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Khóa học Front-end &amp; UI/UX Thực chiến</h3>
+                  <span class="timeline-date">2023 – 2024</span>
+                </div>
+                <p class="timeline-desc">
+                  Hoàn thiện nền tảng HTML5, CSS3, JavaScript hiện đại, React và Figma. Tự xây dựng hơn 10 giao diện chuẩn responsive cho khách hàng cá nhân.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Trường THPT</h3>
+                  <span class="timeline-date">2019 – 2022</span>
+                </div>
+                <p class="timeline-desc">
+                  Bắt đầu tự học lập trình, thiết kế banner và quản trị nội dung mạng xã hội cho câu lạc bộ trường học.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-heading section-heading--sub">Kỹ năng &amp; Công cụ</h3>
+            <div class="skills-card">
+              <div class="skill-row">
+                <div class="skill-info">
+                  <span>HTML / CSS / JavaScript</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--target-width: 90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-info">
+                  <span>Thiết kế UI/UX (Figma)</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--target-width: 82%"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-info">
+                  <span>React / TypeScript / Node.js</span>
+                  <span class="skill-percent">76%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--target-width: 76%"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-info">
+                  <span>Photoshop &amp; Edit Media</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--target-width: 70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: MỤC TIÊU -->
+        <section
+          id="pane-goals"
+          class="tab-pane"
+          role="tabpanel"
+          aria-labelledby="tab-btn-goals"
+        >
+          <div class="section-block">
+            <h2 class="section-heading">Mục tiêu ngắn hạn</h2>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Hoàn thiện Portfolio cá nhân</h3>
+                  <span class="status-badge status-badge--done">Hoàn thành</span>
+                </div>
+                <p class="timeline-desc">
+                  Xây dựng trang web giới thiệu bản thân tối giản, tốc độ nhanh và hiển thị đẹp trên cả điện thoại lẫn máy tính.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Học sâu Full-stack Development</h3>
+                  <span class="status-badge status-badge--doing">Đang thực hiện</span>
+                </div>
+                <p class="timeline-desc">
+                  Nâng cao kỹ năng làm việc với API, cơ sở dữ liệu, tối ưu hiệu năng và triển khai sản phẩm tự động lên cloud.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Ra mắt 2 dự án SaaS nhỏ</h3>
+                  <span class="status-badge status-badge--next">Sắp tới</span>
+                </div>
+                <p class="timeline-desc">
+                  Phát triển công cụ web hữu ích cho cộng đồng học sinh, sinh viên và freelancer tại Việt Nam.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Cải thiện ngoại ngữ &amp; giao tiếp</h3>
+                  <span class="status-badge status-badge--doing">Đang thực hiện</span>
+                </div>
+                <p class="timeline-desc">
+                  Đọc tài liệu kỹ thuật tiếng Anh trôi chảy và tự tin hợp tác với khách hàng, đội nhóm quốc tế.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-heading section-heading--sub">Định hướng tương lai</h3>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Trở thành Product Engineer</h3>
+                  <span class="timeline-date">2027 – 2028</span>
+                </div>
+                <p class="timeline-desc">
+                  Kết hợp tư duy thẩm mỹ của người thiết kế với khả năng giải quyết vấn đề kỹ thuật để tạo ra các sản phẩm thực sự có giá trị.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Xây dựng Studio thiết kế riêng</h3>
+                  <span class="timeline-date">Dài hạn</span>
+                </div>
+                <p class="timeline-desc">
+                  Tập hợp những người bạn cùng đam mê công nghệ và sáng tạo để làm ra nhiều dự án chất lượng cao.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: SỞ THÍCH -->
+        <section
+          id="pane-hobbies"
+          class="tab-pane"
+          role="tabpanel"
+          aria-labelledby="tab-btn-hobbies"
+        >
+          <div class="section-block">
+            <h2 class="section-heading">Sở thích</h2>
+            <div class="hobbies-grid">
+              <article class="hobby-card">
+                <div class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                  </svg>
+                </div>
+                <h3 class="hobby-title">Lập trình &amp; Công nghệ</h3>
+                <p class="hobby-desc">
+                  Thích vọc vạch công cụ mới, tự làm các trang web tiện ích nhỏ và tối ưu giao diện cho thật mượt.
+                </p>
+              </article>
+
+              <article class="hobby-card">
+                <div class="hobby-icon hobby-icon--emerald" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                    <circle cx="12" cy="13" r="3" />
+                  </svg>
+                </div>
+                <h3 class="hobby-title">Nhiếp ảnh &amp; Thiên nhiên</h3>
+                <p class="hobby-desc">
+                  Chụp lại bầu trời, mây chiều, góc phố yên bình và những chuyến đi khám phá cảnh đẹp thiên nhiên.
+                </p>
+              </article>
+
+              <article class="hobby-card">
+                <div class="hobby-icon hobby-icon--pink" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 18V5l12-2v13" />
+                    <circle cx="6" cy="18" r="3" />
+                    <circle cx="18" cy="16" r="3" />
+                  </svg>
+                </div>
+                <h3 class="hobby-title">Nghe nhạc Lo-fi &amp; Indie</h3>
+                <p class="hobby-desc">
+                  Một chiếc tai nghe với playlist nhẹ nhàng giúp tập trung hơn khi code khuya hoặc đọc sách cuối tuần.
+                </p>
+              </article>
+
+              <article class="hobby-card">
+                <div class="hobby-icon hobby-icon--purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="6" y1="12" x2="10" y2="12" />
+                    <line x1="8" y1="10" x2="8" y2="14" />
+                    <line x1="15" y1="13" x2="15.01" y2="13" />
+                    <line x1="18" y1="11" x2="18.01" y2="11" />
+                    <rect x="2" y="6" width="20" height="12" rx="6" />
+                  </svg>
+                </div>
+                <h3 class="hobby-title">Game &amp; Thể thao</h3>
+                <p class="hobby-desc">
+                  Giải trí cùng bạn bè sau giờ học, chơi cầu lông hoặc chạy bộ buổi chiều để giữ tinh thần thoải mái.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-heading section-heading--sub">Châm ngôn yêu thích</h3>
+            <blockquote class="quote-box">
+              <p class="quote-text">“Không cần phải bắt đầu thật hoàn hảo, chỉ cần bắt đầu và tốt hơn chính mình của ngày hôm qua 1% mỗi ngày.”</p>
+              <footer class="quote-author">— Sống chậm, học sâu, làm chất lượng</footer>
+            </blockquote>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="page-footer">
+      <p>&copy; <span id="current-year">2026</span> <span id="footer-name">Nguyễn Minh Khang</span>. Thiết kế theo phong cách Glassmorphism hiện đại.</p>
+    </footer>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-project-title" class="modal-title">Chi tiết dự án</h3>
+        <button type="button" class="modal-close" id="close-project-modal" aria-label="Đóng">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <img id="modal-project-img" src="" alt="" class="modal-preview-img" />
+      <p id="modal-project-desc" class="modal-desc"></p>
+      <div id="modal-project-tags" class="modal-tags"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn--primary" id="btn-close-project-ok">Đóng lại</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Profile Modal -->
+  <div id="edit-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="edit-modal-title" class="modal-title">Tùy chỉnh thông tin cá nhân</h3>
+        <button type="button" class="modal-close" id="close-edit-modal" aria-label="Đóng">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="edit-profile-form" class="edit-form">
+        <div class="avatar-upload-row">
+          <img id="edit-avatar-preview" src="assets/avatar.jpg" alt="Xem trước ảnh đại diện" class="avatar-upload-preview" />
+          <div class="form-field" style="flex: 1;">
+            <label for="input-avatar">Đổi ảnh đại diện</label>
+            <input type="file" id="input-avatar" accept="image/*" />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="input-name">Họ và tên</label>
+            <input type="text" id="input-name" required />
+          </div>
+          <div class="form-field">
+            <label for="input-role">Chức danh / Mô tả ngắn</label>
+            <input type="text" id="input-role" />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="input-email">Email</label>
+            <input type="email" id="input-email" />
+          </div>
+          <div class="form-field">
+            <label for="input-phone">Số điện thoại</label>
+            <input type="text" id="input-phone" />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="input-dob">Ngày sinh</label>
+            <input type="text" id="input-dob" placeholder="VD: 08/05/2004" />
+          </div>
+          <div class="form-field">
+            <label for="input-address">Địa chỉ</label>
+            <input type="text" id="input-address" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="input-bio-1">Đoạn giới thiệu 1</label>
+          <textarea id="input-bio-1"></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="input-bio-2">Đoạn giới thiệu 2</label>
+          <textarea id="input-bio-2"></textarea>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="input-fb">Link Facebook</label>
+            <input type="url" id="input-fb" placeholder="https://facebook.com/..." />
+          </div>
+          <div class="form-field">
+            <label for="input-ig">Link Instagram</label>
+            <input type="url" id="input-ig" placeholder="https://instagram.com/..." />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn--ghost" id="btn-reset-profile">Đặt lại mặc định</button>
+          <button type="submit" class="btn btn--primary">Lưu thay đổi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
