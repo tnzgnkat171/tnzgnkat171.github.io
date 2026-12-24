@@ -29,16 +29,16 @@
   };
 
   const DEFAULT_PROFILE = {
-    name: "Nguyễn Minh Khang",
+    name: "Nguyễn Trung Tùng Nhật",
     role: "Freelancer • Developer & Designer",
-    email: "hello@minhkhang.dev",
-    phone: "0987 654 321",
-    dob: "08/05/2004",
+    email: "nguyentrungtungnhat@gmail.com",
+    phone: "0968751xxx",
+    dob: "17/01/2008",
     address: "Hà Nội, Việt Nam",
     bio1: "Mình là một Freelancer tự do, đang hoạt động trong các lĩnh vực Thiết kế giao diện (UI/UX), Lập trình Web và Social Media.",
     bio2: "Hiện tại mình vừa học vừa làm cũng như không ngừng trau dồi bản thân để ngày càng hoàn thiện hơn. Đối với mình, mỗi ngày chỉ cần tiến bộ thêm một chút thì tương lai chắc chắn sẽ tốt đẹp hơn.",
-    fb: "https://facebook.com",
-    ig: "https://instagram.com",
+    fb: "https://facebook.com/NhatVaNhungNoiBuon.171",
+    ig: "https://instagram.com/yungng4t.zz",
     avatar: "assets/avatar.jpg",
   };
 
